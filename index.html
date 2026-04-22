@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pomoc Drogowa Mikołów - 535 632 791</title>
+    <style>
+        /* Główne kolory */
+        :root {
+            --yellow-light: #ffea00;
+            --yellow-main: #ffcc00;
+            --yellow-dark: #b38f00;
+            --black-light: #333333;
+            --black-main: #111111;
+            --black-dark: #000000;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            /* Efekt połyskującego czarnego tła */
+            background: linear-gradient(135deg, var(--black-light) 0%, var(--black-dark) 40%, var(--black-main) 100%);
+            color: var(--yellow-main);
+            line-height: 1.6;
+            min-height: 100vh;
+        }
+
+        /* Błyszczący, żółty nagłówek */
+        header {
+            background: linear-gradient(to bottom, #fff59d 0%, var(--yellow-main) 40%, var(--yellow-dark) 100%);
+            color: var(--black-dark);
+            padding: 2rem 0;
+            text-align: center;
+            box-shadow: 0 4px 15px rgba(255, 204, 0, 0.4);
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2.5rem;
+            text-transform: uppercase;
+            text-shadow: 1px 1px 2px rgba(255,255,255,0.6);
+        }
+
+        .contact-top {
+            font-size: 1.8rem;
+            font-weight: 900;
+            margin: 0.5rem 0 0 0;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+
+        /* Główny tekst */
+        .hero-text {
+            background: linear-gradient(145deg, #1f1f1f, #0a0a0a);
+            color: var(--yellow-main);
+            padding: 2rem;
+            border: 2px solid var(--yellow-dark);
+            border-radius: 10px;
+            margin-bottom: 2.5rem;
+            font-size: 1.2rem;
+            font-weight: 500;
+            box-shadow: inset 0 0 15px rgba(0,0,0,0.8), 0 5px 15px rgba(0,0,0,0.5);
+            text-align: justify;
+        }
+
+        .btn-container {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+
+        /* Błyszczący przycisk */
+        .btn {
+            display: inline-block;
+            background: linear-gradient(to bottom, #fff59d 0%, var(--yellow-main) 50%, var(--yellow-dark) 100%);
+            color: var(--black-dark);
+            padding: 1.2rem 3rem;
+            text-decoration: none;
+            font-size: 1.8rem;
+            font-weight: 900;
+            border-radius: 50px;
+            border: 2px solid #fff;
+            box-shadow: 0 8px 20px rgba(255, 204, 0, 0.4), inset 0 2px 5px rgba(255,255,255,0.8);
+            text-transform: uppercase;
+            transition: transform 0.2s;
+        }
+
+        .btn:hover {
+            transform: scale(1.05);
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2rem;
+            text-transform: uppercase;
+            margin-bottom: 1.5rem;
+            color: var(--yellow-light);
+            text-shadow: 0 0 10px rgba(255, 204, 0, 0.5);
+        }
+
+        /* Sekcja Opinii */
+        .reviews {
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+            margin-bottom: 3rem;
+        }
+
+        .review-card {
+            background: linear-gradient(145deg, #222, #000);
+            border-left: 5px solid var(--yellow-main);
+            padding: 1.5rem;
+            border-radius: 8px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.7);
+        }
+
+        .stars {
+            color: var(--yellow-main);
+            font-size: 1.5rem;
+            margin-bottom: 0.5rem;
+            text-shadow: 0 0 5px rgba(255, 204, 0, 0.8);
+        }
+
+        .review-text {
+            font-style: italic;
+            margin: 0 0 1rem 0;
+            color: #ddd;
+        }
+
+        .review-author {
+            font-weight: bold;
+            color: var(--yellow-main);
+        }
+
+        /* Kontakt i Godziny */
+        .info-section {
+            background: linear-gradient(to bottom, #111, #000);
+            border: 2px solid var(--yellow-dark);
+            border-radius: 10px;
+            padding: 2rem;
+            margin-bottom: 2rem;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.5);
+        }
+
+        .info-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 2rem;
+        }
+
+        @media (max-width: 768px) {
+            .info-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .info-block p {
+            font-size: 1.2rem;
+            margin: 0.5rem 0;
+        }
+
+        .hours-list {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        .hours-list li {
+            font-size: 1.1rem;
+            margin-bottom: 0.5rem;
+            border-bottom: 1px dashed #444;
+            padding-bottom: 0.3rem;
+            display: flex;
+            justify-content: space-between;
+        }
+
+        .hours-list li span {
+            color: var(--yellow-light);
+            font-weight: bold;
+            text-transform: uppercase;
+        }
+
+        footer {
+            text-align: center;
+            padding: 2rem;
+            color: #666;
+            font-size: 0.9rem;
+            background: #000;
+            border-top: 1px solid #333;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Pomoc Drogowa Mikołów</h1>
+        <p class="contact-top">Zadzwoń: 535 632 791</p>
+    </header>
+
+    <div class="container">
+        <div class="hero-text">
+            Pomoc Drogowa 24/7 – Zawsze na czas! 🚨 Awaria? Wypadek? Brak paliwa? Nie martw się — jesteśmy tu dla Ciebie! ✅ Szybki dojazd na terenie miasta i okolic ✅ Holowanie samochodów osobowych i dostawczych ✅ Pomoc przy odpalaniu auta (rozładowany akumulator) ✅ Dowóz paliwa na miejsce ✅ Wymiana koła na drodze ✅ Konkurencyjne ceny – bez ukrytych kosztów ⏰ Działamy 24 godziny na dobę, 7 dni w tygodniu Twoje bezpieczeństwo to nasz priorytet!
+        </div>
+
+        <div class="btn-container">
+            <a href="tel:535632791" class="btn">📞 Wezwij Pomoc</a>
+        </div>
+
+        <h2 class="section-title">Opinie Klientów</h2>
+        <section class="reviews">
+            <div class="review-card">
+                <div class="stars">★★★★★</div>
+                <p class="review-text">"Usługa wykonana profesjonalnie i szybko. Cena niewygórowana. Polecam."</p>
+                <p class="review-author">~ Krzysztof K</p>
+            </div>
+            <div class="review-card">
+                <div class="stars">★★★★★</div>
+                <p class="review-text">"Polecam usługi tej firmy!! Szybko, sprawnie i fachowo!! Nie ma się do czego przyczepić!!"</p>
+                <p class="review-author">~ Anna K</p>
+            </div>
+            <div class="review-card">
+                <div class="stars">★★★★★</div>
+                <p class="review-text">"Szybko, sprawnie i fachowo nie ma się do czego przyczepić. Polecam"</p>
+                <p class="review-author">~ Agnieszka B</p>
+            </div>
+        </section>
+
+        <section class="info-section">
+            <div class="info-grid">
+                <div class="info-block">
+                    <h2 class="section-title" style="font-size: 1.5rem; text-align: left;">Kontakt</h2>
+                    <p><strong>📞 Telefon:</strong> <span style="color: var(--yellow-light);">535 632 791</span></p>
+                    <p><strong>📍 Adres:</strong> Krótka 46<br>43-190 Mikołów</p>
+                </div>
+                <div class="info-block">
+                    <h2 class="section-title" style="font-size: 1.5rem; text-align: left;">Godziny Otwarcia</h2>
+                    <ul class="hours-list">
+                        <li>Poniedziałek: <span>czynne całą dobę</span></li>
+                        <li>Wtorek: <span>czynne całą dobę</span></li>
+                        <li>Środa: <span>czynne całą dobę</span></li>
+                        <li>Czwartek: <span>czynne całą dobę</span></li>
+                        <li>Piątek: <span>czynne całą dobę</span></li>
+                        <li>Sobota: <span>czynne całą dobę</span></li>
+                        <li>Niedziela: <span>czynne całą dobę</span></li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Pomoc Drogowa Mikołów.</p>
+    </footer>
+
+</body>
+</html>
